@@ -1,0 +1,4644 @@
+[
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_exceptions_permits_for_reroofing_are_required_for_the_following_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_exceptions_permits_for_reroofing_are_required_for_the_following_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R301.6",
+    "sectionTitle": "Exceptions: Permits for reroofing are required for the following:",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "exception"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R301.6",
+      "chunkId": "ch1_chunk_61"
+    },
+    "sourceHash": "sha256:352998d686f46613...ea9b",
+    "trace": {
+      "extractionRunId": "run_468dabef33bb",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "exceptions_permits_for_reroofing_are_required_for_the_following",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "exceptions_permits_for_reroofing_are_required_for_the_following",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "Exceptions: Permits for reroofing are required for the following:",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_exceptions_permits_for_reroofing_are_required_for_the_following_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r101_2_2_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r101_2_2_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R101.2.2",
+    "sectionTitle": "R101.2.2",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "exempt"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R101.2.2",
+      "chunkId": "ch1_chunk_06"
+    },
+    "sourceHash": "sha256:c188aac68096eab0...fd80",
+    "trace": {
+      "extractionRunId": "run_c1ee6f4eb1b0",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r101_2_2",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r101_2_2",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R101.2.2",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r101_2_2_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r102_4_2_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r102_4_2_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R102.4.2",
+    "sectionTitle": "R102.4.2",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "application"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R102.4.2",
+      "chunkId": "ch1_chunk_24"
+    },
+    "sourceHash": "sha256:b035eb6816d22b9d...2030",
+    "trace": {
+      "extractionRunId": "run_a6f6d7831078",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r102_4_2",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r102_4_2",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R102.4.2",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r102_4_2_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r102_7_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r102_7_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R102.7.1",
+    "sectionTitle": "R102.7.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "r102"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R102.7.1",
+      "chunkId": "ch1_chunk_31"
+    },
+    "sourceHash": "sha256:85f9a989afca72c1...554b",
+    "trace": {
+      "extractionRunId": "run_8fa8a3928f24",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r102_7_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r102_7_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R102.7.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r102_7_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r104_10_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r104_10_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R104.10",
+    "sectionTitle": "R104.10",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "application",
+          "approval",
+          "building official",
+          "owner"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R104.10",
+      "chunkId": "ch1_chunk_53"
+    },
+    "sourceHash": "sha256:e2dcb9496cf64459...137d",
+    "trace": {
+      "extractionRunId": "run_6b8e763c107f",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r104_10",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r104_10",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R104.10",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r104_10_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r104_11_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r104_11_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R104.11.1",
+    "sectionTitle": "R104.11.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "building official",
+          "alternative"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R104.11.1",
+      "chunkId": "ch1_chunk_56"
+    },
+    "sourceHash": "sha256:ff168f3b2e2f5ffd...3151",
+    "trace": {
+      "extractionRunId": "run_941ef5f575f8",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r104_11_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r104_11_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R104.11.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r104_11_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r104_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r104_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R104.1",
+    "sectionTitle": "R104.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "application",
+          "building official"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R104.1",
+      "chunkId": "ch1_chunk_40"
+    },
+    "sourceHash": "sha256:a237574b5f099c64...9598",
+    "trace": {
+      "extractionRunId": "run_414413bc3b8a",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r104_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r104_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R104.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r104_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r104_4_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r104_4_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R104.4",
+    "sectionTitle": "R104.4",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "inspection",
+          "building official"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R104.4",
+      "chunkId": "ch1_chunk_43"
+    },
+    "sourceHash": "sha256:8f6672a735b4e188...3824",
+    "trace": {
+      "extractionRunId": "run_c48d469e8764",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r104_4",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r104_4",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R104.4",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r104_4_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r104_8_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r104_8_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R104.8",
+    "sectionTitle": "R104.8",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "exempt"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R104.8",
+      "chunkId": "ch1_chunk_48"
+    },
+    "sourceHash": "sha256:4c56e5d85a9e90c8...6f99",
+    "trace": {
+      "extractionRunId": "run_af67ef76715e",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r104_8",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r104_8",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R104.8",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.78,
+    "citationMatchType": "carryover_adjacent_section",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r104_8_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r104_9_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r104_9_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R104.9.1",
+    "sectionTitle": "R104.9.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "inspection",
+          "building official",
+          "exception"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R104.9.1",
+      "chunkId": "ch1_chunk_52"
+    },
+    "sourceHash": "sha256:13b9d47a0f4a536e...4c5b",
+    "trace": {
+      "extractionRunId": "run_d835e4f36115",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r104_9_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r104_9_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R104.9.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r104_9_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r105_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r105_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R105.1",
+    "sectionTitle": "R105.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "application",
+          "building official",
+          "owner"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R105.1",
+      "chunkId": "ch1_chunk_57"
+    },
+    "sourceHash": "sha256:1a5cfdcc344d7c9f...325e",
+    "trace": {
+      "extractionRunId": "run_205ee981de90",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r105_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r105_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R105.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r105_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r105_2_1_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r105_2_1_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R105.2.1.1",
+    "sectionTitle": "R105.2.1.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "application",
+          "inspection",
+          "building official"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R105.2.1.1",
+      "chunkId": "ch1_chunk_65"
+    },
+    "sourceHash": "sha256:96b2b9812c1c7755...8c4a",
+    "trace": {
+      "extractionRunId": "run_9b494e5fb7b5",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r105_2_1_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r105_2_1_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R105.2.1.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r105_2_1_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r105_2_2_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r105_2_2_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R105.2.2",
+    "sectionTitle": "R105.2.2",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "application",
+          "building official"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R105.2.2",
+      "chunkId": "ch1_chunk_67"
+    },
+    "sourceHash": "sha256:24054dd1939cae1a...9a76",
+    "trace": {
+      "extractionRunId": "run_6a71f43eb126",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r105_2_2",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r105_2_2",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R105.2.2",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r105_2_2_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r105_2_3_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r105_2_3_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R105.2.3",
+    "sectionTitle": "R105.2.3",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "owner"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R105.2.3",
+      "chunkId": "ch1_chunk_68"
+    },
+    "sourceHash": "sha256:5299a1f91b406bcf...a213",
+    "trace": {
+      "extractionRunId": "run_d1b74199a702",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r105_2_3",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r105_2_3",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R105.2.3",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r105_2_3_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r105_2_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r105_2_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R105.2",
+    "sectionTitle": "R105.2",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "exempt",
+          "application",
+          "exception"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R105.2",
+      "chunkId": "ch1_chunk_59"
+    },
+    "sourceHash": "sha256:ec658fa1fec5908e...0507",
+    "trace": {
+      "extractionRunId": "run_c6d2cce1395b",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r105_2",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r105_2",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R105.2",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r105_2_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r105_2_threshold_numeric_threshold",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r105_2_threshold",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R105.2",
+    "sectionTitle": "R105.2",
+    "checkability": "ocr_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "exception"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R105.2",
+      "chunkId": "ch1_chunk_60"
+    },
+    "sourceHash": "sha256:9f35d369aeb09eb9...5628",
+    "trace": {
+      "extractionRunId": "run_1153d658031a",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Numeric threshold: lte 30.0 in.",
+    "requirementType": "numeric_threshold",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r105_2",
+          "valueType": "number",
+          "unit": "in",
+          "patterns": [
+            {
+              "regex": "(?<value>\\d+(?:\\.\\d+)?)\\s*(?<unit>(?:in|\\\"|inch|inches|ft|feet|mm|cm|day|days|month|months|year|years|copy|copies))"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "in",
+            "allowFeetInches": true
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.65,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r105_2",
+          "operator": "lte",
+          "value": 30.0,
+          "unit": "in"
+        }
+      ],
+      "scoring": {
+        "passIf": "value_meets_threshold",
+        "failIf": "value_violates_threshold",
+        "unknownIf": "no_value_found_or_low_confidence"
+      },
+      "output": {
+        "label": "R105.2",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.72,
+      "tier": "high",
+      "extractionAccuracy": "high",
+      "ruleClarityAndStructure": "high",
+      "ocrCheckability": "medium",
+      "summary": "Single-threshold numeric rule extracted with comparator evidence."
+    },
+    "citationConfidence": 0.78,
+    "citationMatchType": "carryover_adjacent_section",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r105_2_threshold|numeric_threshold|lte|30.0|in"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r105_3_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r105_3_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R105.3",
+    "sectionTitle": "R105.3",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "application",
+          "document",
+          "applicant"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R105.3",
+      "chunkId": "ch1_chunk_69"
+    },
+    "sourceHash": "sha256:9b5cd7507d694790...2256",
+    "trace": {
+      "extractionRunId": "run_345dbf803917",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r105_3",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r105_3",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R105.3",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r105_3_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r105_5_threshold_numeric_threshold",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r105_5_threshold",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R105.5",
+    "sectionTitle": "R105.5",
+    "checkability": "ocr_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "building official"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R105.5",
+      "chunkId": "ch1_chunk_75"
+    },
+    "sourceHash": "sha256:e11845e24f749b25...57c0",
+    "trace": {
+      "extractionRunId": "run_efe9ea9620c2",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Numeric threshold: lte 180.0 day.",
+    "requirementType": "numeric_threshold",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r105_5",
+          "valueType": "number",
+          "unit": "day",
+          "patterns": [
+            {
+              "regex": "(?<value>\\d+(?:\\.\\d+)?)\\s*(?<unit>(?:in|\\\"|inch|inches|ft|feet|mm|cm|day|days|month|months|year|years|copy|copies))"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "day",
+            "allowFeetInches": true
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.65,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r105_5",
+          "operator": "lte",
+          "value": 180.0,
+          "unit": "day"
+        }
+      ],
+      "scoring": {
+        "passIf": "value_meets_threshold",
+        "failIf": "value_violates_threshold",
+        "unknownIf": "no_value_found_or_low_confidence"
+      },
+      "output": {
+        "label": "R105.5",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.72,
+      "tier": "high",
+      "extractionAccuracy": "high",
+      "ruleClarityAndStructure": "high",
+      "ocrCheckability": "medium",
+      "summary": "Single-threshold numeric rule extracted with comparator evidence."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r105_5_threshold|numeric_threshold|lte|180.0|day"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r106_1_2_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r106_1_2_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R106.1.2",
+    "sectionTitle": "R106.1.2",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "inspection"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R106.1.2",
+      "chunkId": "ch1_chunk_82"
+    },
+    "sourceHash": "sha256:d6cef9041d77a3e9...ff53",
+    "trace": {
+      "extractionRunId": "run_d52cecb11a3f",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r106_1_2",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r106_1_2",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R106.1.2",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r106_1_2_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r106_1_3_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r106_1_3_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R106.1.3",
+    "sectionTitle": "R106.1.3",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "document"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R106.1.3",
+      "chunkId": "ch1_chunk_83"
+    },
+    "sourceHash": "sha256:c4f4620e8168fb41...685f",
+    "trace": {
+      "extractionRunId": "run_dfa1d7ef675d",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r106_1_3",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r106_1_3",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R106.1.3",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r106_1_3_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r106_1_5_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r106_1_5_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R106.1.5",
+    "sectionTitle": "R106.1.5",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "building official",
+          "applicant"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R106.1.5",
+      "chunkId": "ch1_chunk_70"
+    },
+    "sourceHash": "sha256:64b7fb7874e5b0fc...6a02",
+    "trace": {
+      "extractionRunId": "run_e6969bd207f0",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r106_1_5",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r106_1_5",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R106.1.5",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r106_1_5_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r106_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r106_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R106.1",
+    "sectionTitle": "R106.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "application",
+          "submittal",
+          "document",
+          "building official",
+          "design professional"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R106.1",
+      "chunkId": "ch1_chunk_80"
+    },
+    "sourceHash": "sha256:30f50a1b8acbfbd2...f161",
+    "trace": {
+      "extractionRunId": "run_384d123c5911",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r106_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r106_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R106.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r106_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r106_3_4_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r106_3_4_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R106.3.4",
+    "sectionTitle": "R106.3.4",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "application",
+          "submittal",
+          "document",
+          "building official",
+          "owner"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R106.3.4",
+      "chunkId": "ch1_chunk_91"
+    },
+    "sourceHash": "sha256:023b0078a34b714c...53c8",
+    "trace": {
+      "extractionRunId": "run_0b14f4ee6574",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r106_3_4",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r106_3_4",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R106.3.4",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r106_3_4_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r106_5_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r106_5_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R106.5",
+    "sectionTitle": "R106.5",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "document",
+          "inspection",
+          "building official",
+          "applicant"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R106.5",
+      "chunkId": "ch1_chunk_93"
+    },
+    "sourceHash": "sha256:d9c49f1a539ba01e...94d9",
+    "trace": {
+      "extractionRunId": "run_f1d1547142a1",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r106_5",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r106_5",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R106.5",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r106_5_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r108_2_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r108_2_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R108.2.1",
+    "sectionTitle": "R108.2.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "document"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R108.2.1",
+      "chunkId": "ch1_chunk_103"
+    },
+    "sourceHash": "sha256:220f9e502fd85ec2...2fbd",
+    "trace": {
+      "extractionRunId": "run_2e5c22a6b382",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r108_2_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r108_2_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R108.2.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r108_2_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r108_2_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r108_2_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R108.2",
+    "sectionTitle": "R108.2",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "application",
+          "document",
+          "inspection",
+          "exception"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R108.2",
+      "chunkId": "ch1_chunk_100"
+    },
+    "sourceHash": "sha256:e87e0afadd30b03e...05e6",
+    "trace": {
+      "extractionRunId": "run_62385e7ea744",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r108_2",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r108_2",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R108.2",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r108_2_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r108_6_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r108_6_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R108.6",
+    "sectionTitle": "R108.6",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "exempt",
+          "inspection",
+          "exception"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R108.6",
+      "chunkId": "ch1_chunk_111"
+    },
+    "sourceHash": "sha256:baf6abc0e1331d21...026d",
+    "trace": {
+      "extractionRunId": "run_e70b3ccd2649",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r108_6",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r108_6",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R108.6",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r108_6_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r109_1_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r109_1_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R109.1.1",
+    "sectionTitle": "R109.1.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "inspection"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R109.1.1",
+      "chunkId": "ch1_chunk_113"
+    },
+    "sourceHash": "sha256:bfd4c828f06b199d...7405",
+    "trace": {
+      "extractionRunId": "run_7ea715ae20f9",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r109_1_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r109_1_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R109.1.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r109_1_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r109_1_4_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r109_1_4_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R109.1.4",
+    "sectionTitle": "R109.1.4",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "inspection",
+          "building official"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R109.1.4",
+      "chunkId": "ch1_chunk_121"
+    },
+    "sourceHash": "sha256:49aced8f2118b45a...5a6e",
+    "trace": {
+      "extractionRunId": "run_6f4eb9118666",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r109_1_4",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r109_1_4",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R109.1.4",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r109_1_4_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r109_1_5_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r109_1_5_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R109.1.5.1",
+    "sectionTitle": "R109.1.5.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "inspection",
+          "building official"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R109.1.5.1",
+      "chunkId": "ch1_chunk_122"
+    },
+    "sourceHash": "sha256:c977214e5e732e3b...fd38",
+    "trace": {
+      "extractionRunId": "run_33f046ea1285",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r109_1_5_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r109_1_5_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R109.1.5.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r109_1_5_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r109_1_5_2_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r109_1_5_2_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R109.1.5.2",
+    "sectionTitle": "R109.1.5.2",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "inspection",
+          "building official",
+          "exception"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R109.1.5.2",
+      "chunkId": "ch1_chunk_123"
+    },
+    "sourceHash": "sha256:8d78f0efc5e9ce9f...f094",
+    "trace": {
+      "extractionRunId": "run_716374e4abef",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r109_1_5_2",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r109_1_5_2",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R109.1.5.2",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r109_1_5_2_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r109_1_6_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r109_1_6_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R109.1.6",
+    "sectionTitle": "R109.1.6",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "inspection"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R109.1.6",
+      "chunkId": "ch1_chunk_125"
+    },
+    "sourceHash": "sha256:af3ad52aa97a2c82...4c20",
+    "trace": {
+      "extractionRunId": "run_81686afe15d9",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r109_1_6",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r109_1_6",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R109.1.6",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r109_1_6_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r109_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r109_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R109.1",
+    "sectionTitle": "R109.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "inspection",
+          "approval",
+          "building official",
+          "applicant"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R109.1",
+      "chunkId": "ch1_chunk_112"
+    },
+    "sourceHash": "sha256:d2704a7af6db6e0c...ae6f",
+    "trace": {
+      "extractionRunId": "run_d7dd19607058",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r109_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r109_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R109.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r109_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r109_3_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r109_3_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R109.3",
+    "sectionTitle": "R109.3",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "inspection",
+          "building official"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R109.3",
+      "chunkId": "ch1_chunk_127"
+    },
+    "sourceHash": "sha256:c618dfdff94fd19c...455a",
+    "trace": {
+      "extractionRunId": "run_7a346293a3e8",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r109_3",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r109_3",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R109.3",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r109_3_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r109_4_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r109_4_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R109.4",
+    "sectionTitle": "R109.4",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "inspection",
+          "approval",
+          "building official"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R109.4",
+      "chunkId": "ch1_chunk_128"
+    },
+    "sourceHash": "sha256:35c89b1e123b248a...d6c7",
+    "trace": {
+      "extractionRunId": "run_3ab96cc8b201",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r109_4",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r109_4",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R109.4",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r109_4_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r110_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r110_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R110.1",
+    "sectionTitle": "R110.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "exempt",
+          "application",
+          "approval",
+          "building official",
+          "exception"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R110.1",
+      "chunkId": "ch1_chunk_129"
+    },
+    "sourceHash": "sha256:5c8d3d3235177551...5ad1",
+    "trace": {
+      "extractionRunId": "run_3a96189658da",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r110_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r110_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R110.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r110_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r110_3_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r110_3_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R110.3",
+    "sectionTitle": "R110.3",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "building official",
+          "owner"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R110.3",
+      "chunkId": "ch1_chunk_132"
+    },
+    "sourceHash": "sha256:45686de03c126465...09be",
+    "trace": {
+      "extractionRunId": "run_52a214a1e888",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r110_3",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r110_3",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R110.3",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r110_3_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r112_4_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r112_4_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R112.4",
+    "sectionTitle": "R112.4",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "application",
+          "building official"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R112.4",
+      "chunkId": "ch1_chunk_140"
+    },
+    "sourceHash": "sha256:bfda6931a46b7a18...48fa",
+    "trace": {
+      "extractionRunId": "run_3197ead39f62",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r112_4",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r112_4",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R112.4",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r112_4_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r116_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r116_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R116.1",
+    "sectionTitle": "R116.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "inspection",
+          "building official",
+          "alternative"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R116.1",
+      "chunkId": "ch1_chunk_147"
+    },
+    "sourceHash": "sha256:ccfc21e06526bf94...9559",
+    "trace": {
+      "extractionRunId": "run_b5a972dba373",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r116_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r116_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R116.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r116_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r117_1_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r117_1_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R117.1",
+    "sectionTitle": "R117.1",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "building official"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R117.1",
+      "chunkId": "ch1_chunk_148"
+    },
+    "sourceHash": "sha256:1590d01ab0d76c4f...fb60",
+    "trace": {
+      "extractionRunId": "run_33d07c9d8478",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r117_1",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r117_1",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R117.1",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r117_1_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r202_4_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r202_4_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R202.4",
+    "sectionTitle": "R202.4",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "exception"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R202.4",
+      "chunkId": "ch1_chunk_05"
+    },
+    "sourceHash": "sha256:65132fdd76584e62...8162",
+    "trace": {
+      "extractionRunId": "run_cd1f8c33a812",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r202_4",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r202_4",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R202.4",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r202_4_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r310_7_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r310_7_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R310.7",
+    "sectionTitle": "R310.7",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "building official"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R310.7",
+      "chunkId": "ch1_chunk_39"
+    },
+    "sourceHash": "sha256:e557662c7c167e7e...d9bf",
+    "trace": {
+      "extractionRunId": "run_5a508cda192c",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r310_7",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r310_7",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R310.7",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r310_7_presence|presence|required"
+  },
+  {
+    "schemaVersion": "1.3.1",
+    "requirementId": "req_OR-ORSC-2023_r327_2_presence_presence",
+    "codeEditionId": "OR-ORSC-2023",
+    "conceptId": "concept_r327_2_presence",
+    "jurisdiction": "Oregon",
+    "code": "ORSC 2023",
+    "chapterId": "ORSC_2023_CH1",
+    "chapterNumber": 1,
+    "chapterTitle": "Chapter 1",
+    "chapterOrder": 1,
+    "status": "active",
+    "reviewStatus": "reviewed",
+    "reviewMode": "auto",
+    "disabledAt": null,
+    "disableReason": null,
+    "sectionCitation": "ORSC R327.2",
+    "sectionTitle": "R327.2",
+    "checkability": "manual_only",
+    "applicability": {
+      "runWhen": {
+        "mode": "ocr_table_rows",
+        "anyKeywords": [
+          "permit",
+          "exempt",
+          "approval"
+        ],
+        "notKeywords": [
+          "n/a"
+        ],
+        "minKeywordHits": 1
+      }
+    },
+    "sourceAnchor": {
+      "sourceFile": "CHapter1_ORSC.docx",
+      "chapterNumber": 1,
+      "sectionCitationFoundInText": "R327.2",
+      "chunkId": "ch1_chunk_62"
+    },
+    "sourceHash": "sha256:07cfe720cbfe3490...f842",
+    "trace": {
+      "extractionRunId": "run_0187ee729bd8",
+      "promptVersion": "v1.0.5"
+    },
+    "audit": {
+      "createdAt": "2026-02-20T00:09:37Z",
+      "updatedAt": "2026-02-20T00:09:37Z",
+      "createdBy": "system_seed_v1"
+    },
+    "summary": "Presence requirement extracted from mandatory wording.",
+    "requirementType": "presence",
+    "runtime": {
+      "evidenceSearch": {
+        "targetRowTypes": [
+          "notes",
+          "code"
+        ],
+        "preferredHeaders": [],
+        "keywordWindow": 2
+      },
+      "extractors": [
+        {
+          "name": "r327_2",
+          "valueType": "boolean",
+          "unit": "na",
+          "patterns": [
+            {
+              "regex": "(required|shall\\s+be\\s+provided|must\\s+be\\s+provided)"
+            }
+          ],
+          "normalization": {
+            "assumeUnitIfMissing": "na",
+            "allowFeetInches": false
+          },
+          "confidence": {
+            "minExtractorConfidence": 0.6,
+            "minKeywordSupport": 1
+          }
+        }
+      ],
+      "constraints": [
+        {
+          "extractorName": "r327_2",
+          "operator": "required_true"
+        }
+      ],
+      "scoring": {
+        "passIf": "presence_found",
+        "failIf": "presence_missing",
+        "unknownIf": "evidence_unclear"
+      },
+      "output": {
+        "label": "R327.2",
+        "reportTemplate": "{sectionCitation} \u2014 {label}: {result}."
+      }
+    },
+    "automationConfidence": {
+      "overall": 0.65,
+      "tier": "medium",
+      "extractionAccuracy": "medium",
+      "ruleClarityAndStructure": "medium",
+      "ocrCheckability": "medium",
+      "summary": "Presence rule extracted from explicit modal language."
+    },
+    "citationConfidence": 0.9,
+    "citationMatchType": "exact",
+    "dedupeKey": "sha1:OR-ORSC-2023|concept_r327_2_presence|presence|required"
+  }
+]
